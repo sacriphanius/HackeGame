@@ -1,4 +1,6 @@
-# PROTOCOL: ZERO_TRACE
+![HACKEGAME](banner.jpg)
+
+# HACKEGAME
 
 ## 🇹🇷 Neden Bu Oyunu Yaptık?
 
