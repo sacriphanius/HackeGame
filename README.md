@@ -19,6 +19,11 @@ Bastion sunucusunun içindesin. Yapay zeka güvenlik duvarı **CERBERUS** izini 
 - **Nasıl Oynanır:** `chmod +x 2_Week_2_Hafta && ./2_Week_2_Hafta`
 - **Komutlar:** `grep -rn`, `find`, `ps aux`, `kill -9`, `chmod +x`, `./exploit.sh`, `|` (pipe), `learn <komut>`
 
+### 📦 3. Hafta: Çekirdek Kasa & Geri Sayım Kaçışı (`3_Week_3_Hafta`)
+`root` yetkisiyle **Core Vault**'tasın! Project Chimera verilerini paketle, GhostNet'e sızdır, loglarını temizle ve geri sayım bitmeden temiz çıkış yap.
+- **Nasıl Oynanır:** `chmod +x 3_Week_3_Hafta && ./3_Week_3_Hafta`
+- **Komutlar:** `tar -czvf`, `curl -X POST`, `scp`, `shred`, `rm -rf`, `exit`, `learn <komut>`
+
 ---
 
 ## 🇬🇧 Why We Built This Game
@@ -37,3 +42,8 @@ Decode Vex's encrypted emergency burst, scan for open ports, and breach the Bast
 You are inside the Bastion node, and the AI firewall **CERBERUS** is tracking you! Neutralize the watcher process, find Vex's exploit, and escalate to `root`.
 - **How to Play:** `chmod +x 2_Week_2_Hafta && ./2_Week_2_Hafta`
 - **Commands:** `grep -rn`, `find`, `ps aux`, `kill -9`, `chmod +x`, `./exploit.sh`, `|` (pipe), `learn <cmd>`
+
+### 📦 Week 3: Core Vault & Countdown Escape (`3_Week_3_Hafta`)
+You're inside the **Core Vault** as `root`! Package Project Chimera, exfiltrate it to GhostNet, wipe your logs, and disconnect before the countdown hits 0.
+- **How to Play:** `chmod +x 3_Week_3_Hafta && ./3_Week_3_Hafta`
+- **Commands:** `tar -czvf`, `curl -X POST`, `scp`, `shred`, `rm -rf`, `exit`, `learn <cmd>`
